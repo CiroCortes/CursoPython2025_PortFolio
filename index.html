@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechStore - Tu tienda de tecnología online">
+    <meta name="keywords" content="tecnología, laptops, smartphones, accesorios">
+    <meta name="author" content="TechStore">
+    <title>TechStore - Tienda de Tecnología</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-shop"></i> TechStore
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">
+                            <i class="bi bi-house-door"></i> Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">
+                            <i class="bi bi-grid"></i> Productos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ofertas">
+                            <i class="bi bi-tag"></i> Ofertas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">
+                            <i class="bi bi-envelope"></i> Contacto
+                        </a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="carrito.html" class="btn btn-outline-light position-relative me-3">
+                        <i class="bi bi-cart3"></i> Carrito
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">
+                            0
+                        </span>
+                    </a>
+                    <button class="btn btn-light" type="button">
+                        <i class="bi bi-person"></i> Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-lg-6 text-white">
+                    <h1 class="display-3 fw-bold mb-4">Las Mejores Ofertas en Tecnología</h1>
+                    <p class="lead mb-4">Descubre los últimos productos en laptops, smartphones y accesorios con los mejores precios del mercado.</p>
+                    <a href="#productos" class="btn btn-warning btn-lg px-5 py-3">
+                        <i class="bi bi-cart-plus"></i> Ver Productos
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <i class="bi bi-laptop display-1 text-white"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-4">
+                    <div class="category-card p-4">
+                        <i class="bi bi-laptop display-4 text-primary mb-3"></i>
+                        <h4>Laptops</h4>
+                        <p class="text-muted">Las mejores marcas</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="category-card p-4">
+                        <i class="bi bi-phone display-4 text-success mb-3"></i>
+                        <h4>Smartphones</h4>
+                        <p class="text-muted">Última tecnología</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="category-card p-4">
+                        <i class="bi bi-headphones display-4 text-warning mb-3"></i>
+                        <h4>Accesorios</h4>
+                        <p class="text-muted">Para todos tus dispositivos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section id="productos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Productos Destacados</h2>
+                <p class="lead text-muted">Explora nuestra selección de productos más populares</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="product-badge">Nuevo</div>
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-laptop display-1 text-primary"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Laptop HP Pavilion 15</h5>
+                            <p class="card-text text-muted small">Intel Core i7, 16GB RAM, 512GB SSD, Windows 11</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-half text-warning"></i>
+                                <span class="text-muted small">(124)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="text-muted text-decoration-line-through">$899.99</span>
+                                    <h4 class="text-primary mb-0">$799.99</h4>
+                                </div>
+                                <a href="producto.html?id=1" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="1" data-name="Laptop HP Pavilion 15" data-price="799.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="product-badge badge-sale">-20%</div>
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-phone display-1 text-success"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">iPhone 15 Pro</h5>
+                            <p class="card-text text-muted small">256GB, Titanio Natural, A17 Pro, Cámara 48MP</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <span class="text-muted small">(89)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="text-muted text-decoration-line-through">$1,249.99</span>
+                                    <h4 class="text-primary mb-0">$999.99</h4>
+                                </div>
+                                <a href="producto.html?id=2" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="2" data-name="iPhone 15 Pro" data-price="999.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-headphones display-1 text-warning"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Audífonos Sony WH-1000XM5</h5>
+                            <p class="card-text text-muted small">Cancelación de ruido, Bluetooth, 30h batería</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star text-warning"></i>
+                                <span class="text-muted small">(256)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="text-primary mb-0">$349.99</h4>
+                                </div>
+                                <a href="producto.html?id=3" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="3" data-name="Audífonos Sony WH-1000XM5" data-price="349.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="product-badge">Oferta</div>
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-smartwatch display-1 text-danger"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Apple Watch Series 9</h5>
+                            <p class="card-text text-muted small">GPS, 45mm, Monitor de salud, Resistente al agua</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-half text-warning"></i>
+                                <span class="text-muted small">(178)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="text-muted text-decoration-line-through">$449.99</span>
+                                    <h4 class="text-primary mb-0">$399.99</h4>
+                                </div>
+                                <a href="producto.html?id=4" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="4" data-name="Apple Watch Series 9" data-price="399.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-tablet display-1 text-info"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">iPad Air M2</h5>
+                            <p class="card-text text-muted small">128GB, 11 pulgadas, Wi-Fi, Chip M2</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <span class="text-muted small">(95)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="text-primary mb-0">$649.99</h4>
+                                </div>
+                                <a href="producto.html?id=5" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="5" data-name="iPad Air M2" data-price="649.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-keyboard display-1 text-secondary"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Teclado Mecánico RGB</h5>
+                            <p class="card-text text-muted small">Switch Cherry MX, Retroiluminación RGB, USB-C</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star text-warning"></i>
+                                <span class="text-muted small">(312)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="text-primary mb-0">$129.99</h4>
+                                </div>
+                                <a href="producto.html?id=6" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="6" data-name="Teclado Mecánico RGB" data-price="129.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 7 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="product-badge badge-sale">-15%</div>
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-mouse display-1 text-primary"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Mouse Gaming Logitech G502</h5>
+                            <p class="card-text text-muted small">Sensor HERO 25K, 11 botones programables, RGB</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-half text-warning"></i>
+                                <span class="text-muted small">(445)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="text-muted text-decoration-line-through">$79.99</span>
+                                    <h4 class="text-primary mb-0">$67.99</h4>
+                                </div>
+                                <a href="producto.html?id=7" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="7" data-name="Mouse Gaming Logitech G502" data-price="67.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 8 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-display display-1 text-success"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Monitor 4K 27"</h5>
+                            <p class="card-text text-muted small">IPS, HDR10, 144Hz, USB-C, Ajustable</p>
+                            <div class="mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star text-warning"></i>
+                                <span class="text-muted small">(203)</span>
+                            </div>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="text-primary mb-0">$449.99</h4>
+                                </div>
+                                <a href="producto.html?id=8" class="btn btn-outline-primary w-100 mb-2">
+                                    <i class="bi bi-eye"></i> Ver Detalles
+                                </a>
+                                <button class="btn btn-primary w-100 add-to-cart" data-id="8" data-name="Monitor 4K 27\"" data-price="449.99">
+                                    <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas Especiales -->
+    <section id="ofertas" class="py-5 bg-warning">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="display-4 fw-bold mb-3">¡Ofertas Limitadas!</h2>
+                    <p class="lead">Hasta 50% de descuento en productos seleccionados. ¡No te lo pierdas!</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="#productos" class="btn btn-dark btn-lg px-5">Ver Ofertas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <i class="bi bi-truck display-4 text-primary mb-3"></i>
+                    <h5>Envío Gratis</h5>
+                    <p class="text-muted small">En compras mayores a $50</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <i class="bi bi-shield-check display-4 text-success mb-3"></i>
+                    <h5>Compra Segura</h5>
+                    <p class="text-muted small">Protección garantizada</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <i class="bi bi-arrow-repeat display-4 text-warning mb-3"></i>
+                    <h5>Devoluciones</h5>
+                    <p class="text-muted small">30 días para devolver</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <i class="bi bi-headset display-4 text-info mb-3"></i>
+                    <h5>Soporte 24/7</h5>
+                    <p class="text-muted small">Estamos para ayudarte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="mb-3">
+                        <i class="bi bi-shop"></i> TechStore
+                    </h4>
+                    <p>Tu tienda de confianza para todo lo relacionado con tecnología. Los mejores productos a los mejores precios.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-3">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="#productos" class="text-white-50 text-decoration-none">Productos</a></li>
+                        <li><a href="#ofertas" class="text-white-50 text-decoration-none">Ofertas</a></li>
+                        <li><a href="carrito.html" class="text-white-50 text-decoration-none">Carrito</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3">Información</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50 text-decoration-none">Sobre Nosotros</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Política de Privacidad</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Términos y Condiciones</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt"></i> Calle Principal 123, Ciudad
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone"></i> +1 234 567 890
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope"></i> info@techstore.com
+                        </li>
+                        <li>
+                            <i class="bi bi-clock"></i> Lun-Vie: 9:00 AM - 8:00 PM
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 TechStore. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Hecho con <i class="bi bi-heart-fill text-danger"></i> por TechStore Team</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="cartToast" class="toast hide" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header bg-success text-white">
+                <i class="bi bi-check-circle me-2"></i>
+                <strong class="me-auto">Producto Agregado</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Producto agregado al carrito exitosamente.
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Personalizado -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+

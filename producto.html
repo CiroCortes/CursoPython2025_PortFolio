@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Producto - TechStore</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-shop"></i> TechStore
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house-door"></i> Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#productos">
+                            <i class="bi bi-grid"></i> Productos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#ofertas">
+                            <i class="bi bi-tag"></i> Ofertas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contacto">
+                            <i class="bi bi-envelope"></i> Contacto
+                        </a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="carrito.html" class="btn btn-outline-light position-relative me-3">
+                        <i class="bi bi-cart3"></i> Carrito
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">
+                            0
+                        </span>
+                    </a>
+                    <button class="btn btn-light" type="button">
+                        <i class="bi bi-person"></i> Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="bg-light py-3">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#productos" class="text-decoration-none">Productos</a></li>
+                    <li class="breadcrumb-item active" aria-current="page" id="breadcrumb-title">Producto</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Detalles del Producto -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Imagen del Producto -->
+                <div class="col-lg-6">
+                    <div class="product-image-container bg-light rounded-3 p-5 text-center shadow-sm">
+                        <i class="bi bi-laptop display-1 text-primary mb-3" id="product-icon" style="font-size: 200px;"></i>
+                        <div class="product-badge-large" id="product-badge">Nuevo</div>
+                    </div>
+                    
+                    <!-- Miniaturas -->
+                    <div class="row g-2 mt-3">
+                        <div class="col-3">
+                            <div class="thumbnail-img bg-light rounded p-3 text-center border border-2 border-primary">
+                                <i class="bi bi-laptop fs-3 text-primary"></i>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="thumbnail-img bg-light rounded p-3 text-center">
+                                <i class="bi bi-laptop fs-3 text-muted"></i>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="thumbnail-img bg-light rounded p-3 text-center">
+                                <i class="bi bi-laptop fs-3 text-muted"></i>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="thumbnail-img bg-light rounded p-3 text-center">
+                                <i class="bi bi-laptop fs-3 text-muted"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Información del Producto -->
+                <div class="col-lg-6">
+                    <div class="product-details">
+                        <span class="badge bg-primary mb-3" id="product-category">Laptops</span>
+                        <h1 class="display-5 fw-bold mb-3" id="product-title">Laptop HP Pavilion 15</h1>
+                        
+                        <!-- Calificación -->
+                        <div class="mb-3">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-half text-warning"></i>
+                            <span class="text-muted ms-2">(124 opiniones)</span>
+                        </div>
+
+                        <!-- Precio -->
+                        <div class="mb-4">
+                            <span class="text-muted text-decoration-line-through fs-4 me-3" id="product-old-price">$899.99</span>
+                            <span class="display-4 text-primary fw-bold" id="product-price">$799.99</span>
+                            <span class="badge bg-success ms-3">Ahorra $100</span>
+                        </div>
+
+                        <!-- Descripción -->
+                        <div class="mb-4">
+                            <h5 class="fw-bold">Descripción</h5>
+                            <p class="text-muted" id="product-description">
+                                La Laptop HP Pavilion 15 es perfecta para profesionales y estudiantes que buscan rendimiento y portabilidad. 
+                                Equipada con un procesador Intel Core i7 de última generación, 16GB de RAM DDR4 y 512GB de almacenamiento SSD, 
+                                esta laptop ofrece velocidad excepcional para multitarea y aplicaciones exigentes. Su pantalla Full HD de 15.6 pulgadas 
+                                proporciona imágenes nítidas y colores vibrantes.
+                            </p>
+                        </div>
+
+                        <!-- Especificaciones -->
+                        <div class="mb-4">
+                            <h5 class="fw-bold">Especificaciones Técnicas</h5>
+                            <ul class="list-unstyled" id="product-specs">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Procesador: Intel Core i7-12700H</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Memoria RAM: 16GB DDR4</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Almacenamiento: 512GB SSD NVMe</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Pantalla: 15.6" Full HD IPS</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Sistema Operativo: Windows 11 Home</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Gráficos: Intel Iris Xe Graphics</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Batería: Hasta 8 horas de duración</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Conectividad: Wi-Fi 6, Bluetooth 5.2</li>
+                            </ul>
+                        </div>
+
+                        <!-- Disponibilidad -->
+                        <div class="mb-4">
+                            <h5 class="fw-bold">Disponibilidad</h5>
+                            <span class="badge bg-success fs-6">
+                                <i class="bi bi-check-circle"></i> En Stock
+                            </span>
+                            <span class="text-muted ms-2">Envío en 24-48 horas</span>
+                        </div>
+
+                        <!-- Cantidad -->
+                        <div class="mb-4">
+                            <h5 class="fw-bold">Cantidad</h5>
+                            <div class="input-group" style="max-width: 150px;">
+                                <button class="btn btn-outline-secondary" type="button" id="decreaseQty">
+                                    <i class="bi bi-dash"></i>
+                                </button>
+                                <input type="text" class="form-control text-center" value="1" id="quantity" readonly>
+                                <button class="btn btn-outline-secondary" type="button" id="increaseQty">
+                                    <i class="bi bi-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Botones de Acción -->
+                        <div class="d-grid gap-3">
+                            <button class="btn btn-primary btn-lg" id="add-to-cart-detail">
+                                <i class="bi bi-cart-plus"></i> Agregar al Carrito
+                            </button>
+                            <button class="btn btn-warning btn-lg">
+                                <i class="bi bi-lightning"></i> Comprar Ahora
+                            </button>
+                            <button class="btn btn-outline-secondary btn-lg">
+                                <i class="bi bi-heart"></i> Agregar a Favoritos
+                            </button>
+                        </div>
+
+                        <!-- Beneficios -->
+                        <div class="mt-4 p-3 bg-light rounded">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <i class="bi bi-truck text-primary me-2"></i>
+                                    <small>Envío gratis</small>
+                                </div>
+                                <div class="col-6">
+                                    <i class="bi bi-shield-check text-success me-2"></i>
+                                    <small>Garantía 2 años</small>
+                                </div>
+                                <div class="col-6">
+                                    <i class="bi bi-arrow-repeat text-warning me-2"></i>
+                                    <small>Devolución 30 días</small>
+                                </div>
+                                <div class="col-6">
+                                    <i class="bi bi-credit-card text-info me-2"></i>
+                                    <small>Pago seguro</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs de Información Adicional -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <ul class="nav nav-tabs" id="productTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">
+                                <i class="bi bi-star"></i> Opiniones (124)
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="shipping-tab" data-bs-toggle="tab" data-bs-target="#shipping" type="button" role="tab">
+                                <i class="bi bi-truck"></i> Envío
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="warranty-tab" data-bs-toggle="tab" data-bs-target="#warranty" type="button" role="tab">
+                                <i class="bi bi-shield-check"></i> Garantía
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="tab-content p-4 border border-top-0" id="productTabContent">
+                        <div class="tab-pane fade show active" id="reviews" role="tabpanel">
+                            <h5 class="mb-4">Opiniones de Clientes</h5>
+                            
+                            <!-- Opinión 1 -->
+                            <div class="review-item mb-4 pb-4 border-bottom">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <div>
+                                        <strong>Juan Pérez</strong>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <span class="text-muted small">Hace 2 días</span>
+                                </div>
+                                <p class="text-muted">Excelente laptop, muy rápida y perfecta para mi trabajo. La recomiendo totalmente.</p>
+                            </div>
+
+                            <!-- Opinión 2 -->
+                            <div class="review-item mb-4">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <div>
+                                        <strong>María González</strong>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="text-muted small">Hace 1 semana</span>
+                                </div>
+                                <p class="text-muted">Muy buena calidad-precio. La batería podría durar un poco más, pero en general muy satisfecha.</p>
+                            </div>
+
+                            <button class="btn btn-outline-primary">Ver todas las opiniones</button>
+                        </div>
+                        <div class="tab-pane fade" id="shipping" role="tabpanel">
+                            <h5 class="mb-3">Información de Envío</h5>
+                            <ul>
+                                <li>Envío gratis en compras superiores a $50</li>
+                                <li>Envío estándar: 3-5 días hábiles</li>
+                                <li>Envío express: 24-48 horas</li>
+                                <li>Seguimiento en tiempo real de tu pedido</li>
+                                <li>Empaque seguro y protegido</li>
+                            </ul>
+                        </div>
+                        <div class="tab-pane fade" id="warranty" role="tabpanel">
+                            <h5 class="mb-3">Garantía y Devoluciones</h5>
+                            <ul>
+                                <li>Garantía de fábrica de 2 años</li>
+                                <li>30 días para devoluciones sin preguntas</li>
+                                <li>Soporte técnico gratuito</li>
+                                <li>Reembolso completo si no estás satisfecho</li>
+                                <li>Cobertura contra defectos de fabricación</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Productos Relacionados -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h3 class="mb-4">Productos Relacionados</h3>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-phone display-1 text-success"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">iPhone 15 Pro</h5>
+                            <h4 class="text-primary">$999.99</h4>
+                            <a href="producto.html?id=2" class="btn btn-primary w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-tablet display-1 text-info"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">iPad Air M2</h5>
+                            <h4 class="text-primary">$649.99</h4>
+                            <a href="producto.html?id=5" class="btn btn-primary w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-headphones display-1 text-warning"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Audífonos Sony</h5>
+                            <h4 class="text-primary">$349.99</h4>
+                            <a href="producto.html?id=3" class="btn btn-primary w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card product-card h-100 shadow-sm">
+                        <div class="card-img-top product-img d-flex align-items-center justify-content-center bg-light">
+                            <i class="bi bi-smartwatch display-1 text-danger"></i>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Apple Watch Series 9</h5>
+                            <h4 class="text-primary">$399.99</h4>
+                            <a href="producto.html?id=4" class="btn btn-primary w-100">Ver Detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="mb-3">
+                        <i class="bi bi-shop"></i> TechStore
+                    </h4>
+                    <p>Tu tienda de confianza para todo lo relacionado con tecnología.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-3">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="index.html#productos" class="text-white-50 text-decoration-none">Productos</a></li>
+                        <li><a href="carrito.html" class="text-white-50 text-decoration-none">Carrito</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3">Información</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50 text-decoration-none">Sobre Nosotros</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Política de Privacidad</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt"></i> Calle Principal 123, Ciudad
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone"></i> +1 234 567 890
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope"></i> info@techstore.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 TechStore. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="cartToast" class="toast hide" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header bg-success text-white">
+                <i class="bi bi-check-circle me-2"></i>
+                <strong class="me-auto">Producto Agregado</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Producto agregado al carrito exitosamente.
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Personalizado -->
+    <script src="js/main.js"></script>
+    <script src="js/producto.js"></script>
+</body>
+</html>
+
